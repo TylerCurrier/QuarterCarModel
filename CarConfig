@@ -1,4 +1,17 @@
-um =
-sm =
-sr =
-f
+
+[VEHICLE]
+total_mass = 0.0
+front_weight_dist = 0.0
+rear_weight_dist = 0.0
+
+[FRONT]
+unsprung_mass = 0.0
+spring_rate = 0.0
+motion_ratio = 0.0
+tire_stiffness = 0.0
+
+[REAR]
+unsprung_mass = 0.0
+spring_rate = 0.0
+motion_ratio = 0.0
+tire_stiffness = 0.0
