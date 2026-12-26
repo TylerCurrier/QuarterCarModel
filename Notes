@@ -3,10 +3,10 @@
 Car constants from CarConfig
 Damper equations from .npz models
 
- driving equations - sprung and unsprung
+driving equations - sprung and unsprung
 
- ms zs = -ks ( zs - zu ) - Fd
- mu zu = ks ( zs - zu ) + Fd - kt ( zu - zr )
+ms zs = -ks ( zs - zu ) - Fd
+mu zu = ks ( zs - zu ) + Fd - kt ( zu - zr )
 
 
 Unit conventions
