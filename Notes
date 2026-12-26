@@ -1,0 +1,4 @@
+2 DOF QC Model
+
+Car constants from CarConfig
+Damper equations from .npz models
