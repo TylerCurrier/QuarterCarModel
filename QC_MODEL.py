@@ -1,21 +1,7 @@
-"""
-QUARTER CAR SIMULATOR
---------------------
-Loads:
-  - A MODEL_EVAL .npz file from MODEL_DIR
-  - CONFIG/CarConfig.txt from the repository
-
-The current MODEL_EVAL archive stores peak-force/peak-velocity (PVP) values
-at discrete test speeds. This program interpolates those measured PVP points
-to obtain damper force at the instantaneous simulated shaft velocity.
-
-Units:
-  CarConfig mass values: lb (weight)
-  CarConfig spring/tire rates: lb/ft
-  Damper archive force: lbf
-  Damper archive velocity: in/s
-  Internal solver: ft, seconds, lbf, slugs
-"""
+#QC_MODEL
+#Tyler Currier
+#FSAE - 49ers Racing Vehicle Dynamics
+#Dec 27, 2026
 
 from __future__ import annotations
 
