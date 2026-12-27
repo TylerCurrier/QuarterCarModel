@@ -6,12 +6,10 @@ rear_weight_dist = .45
 
 [FRONT]
 unsprung_mass = 10
-spring_rate = 250
 motion_ratio = 1
 tire_stiffness = 1500
 
 [REAR]
 unsprung_mass = 10
-spring_rate = 350
 motion_ratio = 1
 tire_stiffness = 1700
