@@ -13,3 +13,5 @@ Unit conventions
 Mass = lbm
 Weight = lbf
 Stiffness = Lbf/in
+Weight Dist = percentages
+
