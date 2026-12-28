@@ -1,15 +1,15 @@
 
 [VEHICLE]
-total_mass = 300
-front_weight_dist = .55
-rear_weight_dist = .45
+total_mass = 502
+front_weight_dist = .494
+rear_weight_dist = .506
 
 [FRONT]
-unsprung_mass = 10
+unsprung_mass = 22
 motion_ratio = 1
-tire_stiffness = 1500
+tire_stiffness = 615.52
 
 [REAR]
-unsprung_mass = 10
+unsprung_mass = 22
 motion_ratio = 1
-tire_stiffness = 1700
+tire_stiffness = 687.5

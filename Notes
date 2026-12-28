@@ -15,3 +15,4 @@ Weight = lbf
 Stiffness = Lbf/in
 Weight Dist = percentages
 
+CarConfig values are coming from Harrisons MathCad target RideRateCalculations
