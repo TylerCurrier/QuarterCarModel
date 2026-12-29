@@ -6,7 +6,7 @@ rear_weight_dist = .506
 
 [FRONT]
 unsprung_mass = 22
-motion_ratio = 1
+motion_ratio = .8
 tire_stiffness = 615.52
 
 [REAR]
